@@ -1,0 +1,4 @@
+*.venv
+*.pdf
+*.hdf5
+*.pth
